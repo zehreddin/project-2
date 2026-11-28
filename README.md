@@ -45,3 +45,14 @@ The project follows a modular structure, separating the main game cycle into sma
 This project strengthened my ability to plan, structure, and develop larger programs. It helped me understand how to break down a project into smaller tasks, assign responsibilities to functions, and connect them through a clear program flow before writing the code.
 
 🏆 Project 2. From Planning to Structured Programming.
+
+## 📸 Screenshots
+
+### ⚙️ Quiz Setup
+![Quiz Setup](images/quiz-setup.png)
+
+### 🏆 Quiz Results
+![Quiz Results](images/quiz-results.png)
+
+### 🔍 Question Review
+![Question Review](images/question-review.png)
